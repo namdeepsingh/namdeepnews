@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - College News</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="auth.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="top-menu">
+        <div class="menu-left">
+            <h1 class="logo" onclick="window.location.href='index.html'">College<span>News</span></h1>
+        </div>
+        <div class="menu-center"></div>
+        <div class="menu-right"></div>
+    </header>
+
+    <!-- REGISTER FORM -->
+    <div class="auth-container">
+        <div class="auth-box">
+            <h1 class="auth-logo">College<span>News</span></h1>
+            <p class="auth-subtitle">Create your account</p>
+
+            <div class="error-message" id="errorMessage"></div>
+            <div class="success-message" id="successMessage"></div>
+
+            <div class="input-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Choose a username">
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email">
+            </div>
+
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Create a password">
+                <span class="toggle-password" id="togglePassword">👁</span>
+            </div>
+
+            <div class="input-group">
+                <label for="confirmPassword">Confirm Password</label>
+                <input type="password" id="confirmPassword" placeholder="Repeat your password">
+            </div>
+
+            <button class="auth-btn" id="registerBtn">Create Account</button>
+
+            <p class="auth-switch">
+                Already have an account?
+                <a href="login.html">Sign In</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="register.js"></script>
+</body>
+
+</html>

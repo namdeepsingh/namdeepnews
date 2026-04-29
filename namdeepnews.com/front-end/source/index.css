@@ -1,0 +1,286 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+}
+
+.top-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    z-index: 1000;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.logo span {
+    color: #ff0000;
+    font-weight: bold;
+}
+
+.menu-center {
+    display: flex;
+    width: 40%;
+}
+
+.menu-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.menu-center input {
+    width: 100%;
+    padding: 8px 15px;
+    border: 1px solid #ccc;
+    border-radius: 20px 0 0 20px;
+    outline: none;
+}
+
+.search-btn {
+    padding: 8px 20px;
+    border: 1px solid #ccc;
+    border-left: none;
+    border-radius: 0 20px 20px 0;
+    cursor: pointer;
+    background: #f0f0f0;
+}
+
+.signin-btn {
+    padding: 8px 15px;
+    border: 1px solid #065fd4;
+    color: #065fd4;
+    background: white;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.sidebar {
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 240px;
+    height: calc(100vh - 60px);
+    background: white;
+    padding: 15px 0;
+    overflow-y: auto;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    padding: 12px 25px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.sidebar li:hover,
+.sidebar li.active {
+    background: #f2f2f2;
+}
+
+.sidebar hr {
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin: 10px 0;
+}
+
+.main-container {
+    display: flex;
+    margin-top: 60px;
+}
+
+.content {
+    margin-left: 240px;
+    padding: 25px;
+    width: 100%;
+}
+
+.article-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.article-card {
+    cursor: pointer;
+}
+
+.thumbnail {
+    width: 100%;
+    aspect-ratio: 16/9;
+    background: #ddd;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.article-info h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+    line-height: 1.4;
+}
+
+.author {
+    font-size: 12px;
+    color: #606060;
+}
+/* ─── DARK MODE ─────────────────────────────────────────────── */
+body.dark-mode {
+    background-color: #0f0f0f;
+    color: #e0e0e0;
+}
+
+body.dark-mode .top-menu {
+    background: #212121;
+    border-bottom-color: #383838;
+}
+
+body.dark-mode .sidebar {
+    background: #212121;
+}
+
+body.dark-mode .sidebar li:hover,
+body.dark-mode .sidebar li.active {
+    background: #383838;
+}
+
+body.dark-mode .sidebar hr {
+    border-top-color: #383838;
+}
+
+body.dark-mode .article-card .article-info h3 {
+    color: #e0e0e0;
+}
+
+body.dark-mode .author {
+    color: #aaaaaa;
+}
+
+body.dark-mode .thumbnail {
+    background: #383838;
+}
+
+body.dark-mode .menu-center input {
+    background: #121212;
+    border-color: #383838;
+    color: #e0e0e0;
+}
+
+body.dark-mode .search-btn {
+    background: #383838;
+    border-color: #383838;
+    color: #e0e0e0;
+}
+
+body.dark-mode .signin-btn {
+    background: #212121;
+    color: #3ea6ff;
+    border-color: #3ea6ff;
+}
+/* ─── PROFILE MENU ──────────────────────────────────────────── */
+.profile-menu {
+    position: relative;
+}
+
+.profile-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #065fd4;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.profile-dropdown {
+    display: none;
+    position: absolute;
+    top: 45px;
+    right: 0;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 10px;
+    min-width: 180px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    z-index: 9999;
+}
+
+.profile-dropdown.show {
+    display: block;
+}
+
+.profile-name {
+    font-weight: bold;
+    font-size: 14px;
+    padding: 5px 10px;
+    color: #333;
+}
+
+.profile-dropdown hr {
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin: 8px 0;
+}
+
+.dropdown-item {
+    width: 100%;
+    padding: 8px 10px;
+    border: none;
+    background: none;
+    text-align: left;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 8px;
+    color: #333;
+}
+
+.dropdown-item:hover {
+    background: #f2f2f2;
+}
+
+/* ─── DARK MODE PROFILE ─────────────────────────────────────── */
+body.dark-mode .profile-dropdown {
+    background: #212121;
+    border-color: #383838;
+}
+
+body.dark-mode .profile-name {
+    color: #e0e0e0;
+}
+
+body.dark-mode .profile-dropdown hr {
+    border-top-color: #383838;
+}
+
+body.dark-mode .dropdown-item {
+    color: #e0e0e0;
+}
+
+body.dark-mode .dropdown-item:hover {
+    background: #383838;
+}

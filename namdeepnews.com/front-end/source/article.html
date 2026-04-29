@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article - College News</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="article.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+
+<body>
+
+    <!-- NAVBAR (same as index.html) -->
+    <header class="top-menu">
+        <div class="menu-left">
+            <h1 class="logo" onclick="window.location.href='index.html'">College<span>News</span></h1>
+        </div>
+        <div class="menu-center">
+            <input id="searchInput" type="text" placeholder="Search articles...">
+            <button class="search-btn" id="searchBtn">🔍</button>
+        </div>
+        <div class="menu-right">
+            <button class="signin-btn">Sign In</button>
+        </div>
+    </header>
+
+    <!-- MAIN LAYOUT -->
+    <div class="article-page-container">
+
+        <!-- LEFT: MAIN ARTICLE -->
+        <div class="article-main">
+
+            <!-- ARTICLE IMAGE -->
+            <div class="article-hero-image" id="articleImage"></div>
+
+            <!-- ARTICLE HEADER -->
+            <div class="article-header">
+                <span class="article-category" id="articleCategory"></span>
+                <h1 class="article-title" id="articleTitle"></h1>
+                <div class="article-meta">
+                    <span id="articleAuthor"></span>
+                    <span class="meta-dot">•</span>
+                    <span id="articleTime"></span>
+                </div>
+            </div>
+
+            <!-- ARTICLE BODY -->
+            <div class="article-body" id="articleBody"></div>
+
+            <!-- COMMENTS SECTION -->
+            <div class="comments-section">
+                <h2>Comments</h2>
+
+                <!-- Comment input (shown when logged in) -->
+                <div class="comment-input-area" id="commentInputArea">
+                    <img class="comment-avatar" src="" alt="You" id="userAvatar">
+                    <div class="comment-input-wrapper">
+                        <input type="text" id="commentInput" placeholder="Add a comment...">
+                        <div class="comment-buttons" id="commentButtons" style="display:none;">
+                            <button class="cancel-btn" id="cancelBtn">Cancel</button>
+                            <button class="submit-btn" id="submitBtn">Comment</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Not logged in message -->
+                <div class="login-to-comment" id="loginToComment">
+                    <p>
+                        <button class="signin-btn" onclick="window.location.href='login.html'">Sign In</button>
+                        to leave a comment
+                    </p>
+                </div>
+
+                <!-- Comments list -->
+                <div class="comments-list" id="commentsList"></div>
+            </div>
+
+        </div>
+
+        <!-- RIGHT: RECOMMENDED ARTICLES -->
+        <aside class="article-sidebar">
+            <h3 class="sidebar-title">Recommended</h3>
+            <div id="recommendedList"></div>
+        </aside>
+
+    </div>
+
+    <script src="article.js"></script>
+</body>
+
+</html>

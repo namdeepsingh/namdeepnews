@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College News - Home</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+
+<body>
+
+    <header class="top-menu">
+        <div class="menu-left">
+            <h1 class="logo">College<span>News</span></h1>
+        </div>
+        <div class="menu-center">
+            <input id="searchInput" type="text" placeholder="Search articles...">
+            <button class="search-btn" id="searchBtn">🔍</button>
+        </div>
+        <div class="menu-right">
+            <button class="signin-btn">Sign In</button>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="sidebar">
+            <nav>
+                <ul>
+                    <li class="active">🏠 Home</li>
+                    <li>🔥 Trending</li>
+                    <li>📁 Categories</li>
+                    <hr>
+                    <li>🎓 Campus Life</li>
+                    <li>💻 Tech & Science</li>
+                    <li>⚽ Sports</li>
+                    <hr>
+                    <li>⚙️ Settings</li>
+                    <li>❓ Help</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <div class="article-grid" id="articleGrid"></div>
+                <div class="article-card">
+                    <div class="thumbnail"></div>
+                    <div class="article-info">
+                        <h3>New Campus Library Opening Next Week</h3>
+                        <p class="author">By Jane Doe • 2 hours ago</p>
+                    </div>
+                </div>
+                <div class="article-card">
+                    <div class="thumbnail"></div>
+                    <div class="article-info">
+                        <h3>Student Elections: Meet the Candidates</h3>
+                        <p class="author">By John Smith • 5 hours ago</p>
+                    </div>
+                </div>
+                <div class="article-card">
+                    <div class="thumbnail"></div>
+                    <div class="article-info">
+                        <h3>Top 10 Study Spots on Campus</h3>
+                        <p class="author">By Sarah Lee • 1 day ago</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>

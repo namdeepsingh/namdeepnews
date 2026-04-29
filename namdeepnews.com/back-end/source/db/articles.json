@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "New Campus Library Opening Next Week",
+    "author": "Jane Doe",
+    "time": "2 hours ago",
+    "category": "Campus Life",
+    "image": "",
+    "body": "<p>The university has announced the grand opening of its brand new campus library, set to open its doors to students next Monday morning. The facility spans over 50,000 square feet and features state-of-the-art study spaces, collaborative rooms, and a vast digital resource center.</p><p>University officials say the new library has been in planning for over three years, with input from students, faculty, and industry experts. The building is also fully sustainable, powered by solar panels and featuring rainwater recycling systems.</p><p>Students will have access to over 200 individual study pods, 15 group collaboration rooms, a 24/7 digital lab, and a rooftop reading garden. The library will be open from 7am to midnight on weekdays and 9am to 10pm on weekends.</p>"
+  },
+  {
+    "id": 2,
+    "title": "Student Elections: Meet the Candidates",
+    "author": "John Smith",
+    "time": "5 hours ago",
+    "category": "Campus Life",
+    "image": "",
+    "body": "<p>This year's student union elections are just around the corner, and five candidates have officially registered to run for the position of Student President. Voting opens next Wednesday and runs through Friday.</p><p>The candidates come from diverse backgrounds and are each campaigning on different platforms, ranging from mental health support and affordable housing to academic reform and sustainability initiatives.</p><p>A public debate will be held in the main auditorium on Tuesday evening at 6pm, where all candidates will answer questions submitted by students.</p>"
+  },
+  {
+    "id": 3,
+    "title": "Top 10 Study Spots on Campus",
+    "author": "Sarah Lee",
+    "time": "1 day ago",
+    "category": "Campus Life",
+    "image": "",
+    "body": "<p>Finding the perfect study spot can make all the difference when it comes to productivity. Whether you prefer total silence or a gentle buzz of background noise, our campus has something for everyone.</p><p>Coming in at number one is the newly renovated East Wing reading room, known for its natural light and quiet atmosphere. Second place goes to the garden courtyard behind the science building, perfect for outdoor studying on warm days.</p>"
+  },
+  {
+    "id": 4,
+    "title": "AI Research Breakthrough at College Lab",
+    "author": "Mark Chen",
+    "time": "3 hours ago",
+    "category": "Tech & Science",
+    "image": "",
+    "body": "<p>Researchers at the university's artificial intelligence lab have announced a significant breakthrough in natural language processing that could change the way computers understand human speech.</p><p>The team, led by Professor Angela Torres, developed a new algorithm that improves contextual understanding in AI models by over 40% compared to existing methods.</p>"
+  },
+  {
+    "id": 5,
+    "title": "College Football Team Wins Championship",
+    "author": "Tom Brown",
+    "time": "6 hours ago",
+    "category": "Sports",
+    "image": "",
+    "body": "<p>In a thrilling match that went into extra time, the college football team claimed the regional championship title last Saturday with a 3-2 victory over rival university. Thousands of students packed the stadium to witness the historic win.</p><p>Captain David Osei scored the winning goal in the 112th minute, sending the crowd into celebration.</p>"
+  },
+  {
+    "id": 6,
+    "title": "New Cybersecurity Course Launched",
+    "author": "Lisa Park",
+    "time": "2 days ago",
+    "category": "Tech & Science",
+    "image": "",
+    "body": "<p>The computer science department has launched a brand new undergraduate course in cybersecurity starting next semester. The course is open to all second and third year students regardless of their degree programme.</p><p>The curriculum covers ethical hacking, network security, cryptography, and data privacy law.</p>"
+  }
+]
